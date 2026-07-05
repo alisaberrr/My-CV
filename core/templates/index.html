@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 
@@ -50,11 +51,11 @@
                         small description about myself
                     </p>
                     <a href="#contact" class="btn btn-danger me-2">Get in touch</a>
-                    <a href="assets/Aly_Saber_CV (1).docx" class="btn btn-outline-dark">Download résumé</a>
+                    <a href="{% static 'assets/Aly_Saber_CV (1).docx'}" class="btn btn-outline-dark">Download résumé</a>
                 </div>
 
                 <div class="col-md-4 text-center mt-4 mt-md-0">
-                    <img src="assets/img5.jpg" alt="AS" class="rounded-circle mx-auto d-block"
+                    <img src="{% static 'assets/img5.jpg'}" alt="AS" class="rounded-circle mx-auto d-block"
                         style="width:180px; height:180px; object-fit: cover; object-position: center 30%;">
                 </div>
 
